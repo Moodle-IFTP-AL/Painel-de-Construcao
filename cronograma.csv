@@ -2,6 +2,6 @@ tipo,semana,unidade,dia,ordem,texto,quem,fundo,cor,fundoQ,corQ,negrito,borda,not
 semana,2026-11-30,,,,SEMANA DE 30/11 A 04/12   ·   nada previsto,,,,,,,,,,
 dia,2026-11-30,,2026-11-30,0,SEG 30/11,,#3A4766,#FFFFFF,,,,,,,
 dia,2026-11-30,,2026-12-01,1,TER 01/12,,#3A4766,#FFFFFF,,,,,,,
-dia,2026-11-30,,2026-12-02,2,QUA 02/12,hoje,#FECB55,#14213A,,,,,,,
-dia,2026-11-30,,2026-12-03,3,QUI 03/12,,#1B6E8C,#FFFFFF,,,,,,,
+dia,2026-11-30,,2026-12-02,2,QUA 02/12,,#3A4766,#FFFFFF,,,,,,,
+dia,2026-11-30,,2026-12-03,3,QUI 03/12,hoje,#FECB55,#14213A,,,,,,,
 dia,2026-11-30,,2026-12-04,4,SEX 04/12,,#1B6E8C,#FFFFFF,,,,,,,
