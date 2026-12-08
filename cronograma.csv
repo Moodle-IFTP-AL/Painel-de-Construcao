@@ -1,7 +1,7 @@
 tipo,semana,unidade,dia,ordem,texto,quem,fundo,cor,fundoQ,corQ,negrito,borda,nota,fase,ref
 semana,2026-12-07,,,,SEMANA DE 07/12 A 11/12   ·   nada previsto,,,,,,,,,,
-dia,2026-12-07,,2026-12-07,0,SEG 07/12,hoje,#FECB55,#14213A,,,,,,,
-dia,2026-12-07,,2026-12-08,1,TER 08/12,,#1B6E8C,#FFFFFF,,,,,,,
+dia,2026-12-07,,2026-12-07,0,SEG 07/12,,#3A4766,#FFFFFF,,,,,,,
+dia,2026-12-07,,2026-12-08,1,TER 08/12,hoje,#FECB55,#14213A,,,,,,,
 dia,2026-12-07,,2026-12-09,2,QUA 09/12,,#1B6E8C,#FFFFFF,,,,,,,
 dia,2026-12-07,,2026-12-10,3,QUI 10/12,,#1B6E8C,#FFFFFF,,,,,,,
 dia,2026-12-07,,2026-12-11,4,SEX 11/12,,#1B6E8C,#FFFFFF,,,,,,,
