@@ -1,7 +1,7 @@
 tipo,semana,unidade,dia,ordem,texto,quem,fundo,cor,fundoQ,corQ,negrito,borda,nota,fase,ref
-semana,2026-12-28,,,,SEMANA DE 28/12 A 01/01   ·   nada previsto,,,,,,,,,,
-dia,2026-12-28,,2026-12-28,0,SEG 28/12,,#3A4766,#FFFFFF,,,,,,,
-dia,2026-12-28,,2026-12-29,1,TER 29/12,,#3A4766,#FFFFFF,,,,,,,
-dia,2026-12-28,,2026-12-30,2,QUA 30/12,,#3A4766,#FFFFFF,,,,,,,
-dia,2026-12-28,,2026-12-31,3,QUI 31/12,,#3A4766,#FFFFFF,,,,,,,
-dia,2026-12-28,,2027-01-01,4,SEX 01/01,hoje,#FECB55,#14213A,,,,,,,
+semana,2027-01-04,,,,SEMANA DE 04/01 A 08/01   ·   nada previsto,,,,,,,,,,
+dia,2027-01-04,,2027-01-04,0,SEG 04/01,,#1B6E8C,#FFFFFF,,,,,,,
+dia,2027-01-04,,2027-01-05,1,TER 05/01,,#1B6E8C,#FFFFFF,,,,,,,
+dia,2027-01-04,,2027-01-06,2,QUA 06/01,,#1B6E8C,#FFFFFF,,,,,,,
+dia,2027-01-04,,2027-01-07,3,QUI 07/01,,#1B6E8C,#FFFFFF,,,,,,,
+dia,2027-01-04,,2027-01-08,4,SEX 08/01,,#1B6E8C,#FFFFFF,,,,,,,
